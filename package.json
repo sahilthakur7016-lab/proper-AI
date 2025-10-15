@@ -1,0 +1,20 @@
+{
+  "name": "devops-projects",
+  "version": "1.0.0",
+  "description": "[![Forks][forks-shield]][forks-url]\r [![Stars][stars-shield]][stars-url]\r [![Issues][issues-shield]][issues-url]\r [![Last Commit][commit-shield]][commit-url]\r [![Code of Conduct][coc-shield]][coc-url]\r [![Contributing][contrib-shield]][contrib-url]",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NotHarshhaa/DevOps-Projects.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NotHarshhaa/DevOps-Projects/issues"
+  },
+  "homepage": "https://github.com/NotHarshhaa/DevOps-Projects#readme"
+}
